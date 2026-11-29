@@ -39,3 +39,18 @@
 @media(max-width:850px){.legend{display:flex;flex-wrap:wrap;gap:8px}.legend-item{font-size:12px;padding:6px 9px}.map-watermark{left:14px;top:14px;font-size:12px;padding:5px 7px}.map-credit{font-size:8.5px;line-height:1.25;padding:5px 7px}.map-frame{height:470px}.map-canvas{min-width:0}}
 
 @media(max-width:850px){.map-head .legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 12px;width:max-content;max-width:100%;box-shadow:0 5px 16px rgba(16,44,80,.06)}.map-head .legend-item{display:inline-flex;align-items:center;color:var(--ink)}.map-head .dot{flex:0 0 10px}.map-watermark{font-size:12px;right:12px;top:12px}}
+
+
+/* Nova agenda 2027 — identidade visual institucional */
+.agenda-intro{display:grid;grid-template-columns:58px 1fr auto;align-items:center;gap:18px;background:linear-gradient(115deg,#102c50,#183b68);color:#fff;border-radius:18px;padding:24px 28px;margin:0 0 24px;box-shadow:0 14px 32px rgba(16,44,80,.13)}
+.agenda-intro-icon{width:52px;height:52px;display:grid;place-items:center;border-radius:15px;background:rgba(224,180,77,.16);color:#e0b44d;font-size:30px}
+.agenda-intro strong{font-size:18px;color:#fff}
+.agenda-intro p{margin:4px 0 0;color:#dbe5ef;font-size:14px}
+.agenda-count{text-align:center;border-left:1px solid rgba(255,255,255,.2);padding-left:25px;min-width:110px}
+.agenda-count strong{display:block;color:#e0b44d;font-size:34px;line-height:1.1}
+.agenda-count span{font-size:11px;color:#dbe5ef;font-weight:700}
+.agenda-table-wrap table{min-width:760px}
+.agenda-table-wrap td:first-child{color:var(--gold);font-weight:900}
+.tag.next{background:#f7eed9;color:#8c6719}
+.agenda-note{font-size:13px;color:var(--muted);margin:14px 2px 0}
+@media(max-width:650px){.agenda-intro{grid-template-columns:48px 1fr;padding:19px;gap:12px}.agenda-intro-icon{width:44px;height:44px;font-size:25px}.agenda-count{grid-column:1/-1;border-left:0;border-top:1px solid rgba(255,255,255,.2);padding:12px 0 0;display:flex;align-items:center;justify-content:center;gap:9px}.agenda-count strong{font-size:28px}.agenda-count span{font-size:12px}}

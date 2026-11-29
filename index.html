@@ -17,7 +17,7 @@
     <button class="menu-btn" aria-label="Abrir menu">☰</button>
     <nav id="menu">
       <a href="#inicio">Início</a><a href="#projeto">O projeto</a><a href="#como-funciona">Como funciona</a>
-      <a href="#mapa">Mapa</a><a href="#cronograma">Cronograma</a><a href="#equipe">Equipe</a>
+      <a href="#mapa">Mapa</a><a href="#cronograma">2026</a><a href="#cronograma-2027">Cronograma 2027</a><a href="#equipe">Equipe</a>
       <a href="#solicitar" class="nav-cta">Solicitar atendimento</a>
     </nav>
   </div>
@@ -39,9 +39,9 @@
 
 <section class="stats">
  <div class="container stats-grid">
-  <div><span>Ações previstas no cronograma</span><strong>8</strong></div>
-  <div><span>Municípios previstos</span><strong>6</strong></div>
-  <div><span>Áreas jurídicas prioritárias</span><strong>9</strong></div>
+  <div><span>Encontros realizados em 2026</span><strong>8</strong></div>
+  <div><span>Encontros programados em 2027</span><strong>8</strong></div>
+  <div><span>Municípios na agenda 2027</span><strong>8</strong></div>
   <div><span>Atuação voltada à comunidade</span><strong>100%</strong></div>
  </div>
 </section>
@@ -99,9 +99,31 @@
 
 <section id="cronograma" class="section">
  <div class="container">
-  <div class="section-head"><span class="eyebrow">AGENDA 2026</span><h2>Cronograma de encontros</h2><p>Período previsto: 08/08/2026 a 28/11/2026.</p></div>
-  <div class="filters"><button class="filter active" data-filter="all">Todos</button><button class="filter" data-filter="done">Realizados</button><button class="filter" data-filter="next">Próximos</button></div>
+  <div class="section-head"><span class="eyebrow">RETROSPECTIVA • 2026</span><h2>Encontros realizados</h2><p>Os oito encontros previstos para o período de agosto a novembro de 2026 foram concluídos, fortalecendo a presença do Projeto Pro Bono junto às comunidades da região.</p></div>
+  <div class="filters"><button class="filter active" data-filter="all">Todos os encontros</button><button class="filter" data-filter="done">Realizados</button></div>
   <div class="table-wrap"><table id="schedule"><thead><tr><th>Data</th><th>Cidade</th><th>Local</th><th>Situação</th></tr></thead><tbody></tbody></table></div>
+ </div>
+</section>
+
+<section id="cronograma-2027" class="section alt">
+ <div class="container">
+  <div class="section-head"><span class="eyebrow">CONTINUIDADE • 2027</span><h2>O Pro Bono segue em movimento</h2><p>Em 2027, o Projeto de Extensão Pro Bono UNIPLAC dará continuidade às ações itinerantes, ampliando sua presença regional e aproximando ainda mais a universidade das comunidades. Confira a programação prevista para o primeiro semestre.</p></div>
+  <div class="agenda-intro">
+   <div class="agenda-intro-icon">✦</div>
+   <div><strong>Uma nova etapa, o mesmo compromisso.</strong><p>Seguimos conectando conhecimento, acolhimento e garantia de direitos, com atuação interdisciplinar e compromisso com a comunidade.</p></div>
+   <div class="agenda-count"><strong>8</strong><span>encontros previstos</span></div>
+  </div>
+  <div class="table-wrap agenda-table-wrap"><table id="schedule-2027"><thead><tr><th>Encontro</th><th>Data</th><th>Cidade</th><th>Local</th><th>Situação</th></tr></thead><tbody>
+   <tr><td>01</td><td>06/03/2027</td><td><strong>Capão Alto</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+   <tr><td>02</td><td>20/03/2027</td><td><strong>Bocaina do Sul</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+   <tr><td>03</td><td>10/04/2027</td><td><strong>Otacílio Costa</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+   <tr><td>04</td><td>24/04/2027</td><td><strong>Urupema</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+   <tr><td>05</td><td>08/05/2027</td><td><strong>Rio Rufino</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+   <tr><td>06</td><td>22/05/2027</td><td><strong>São José do Cerrito</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+   <tr><td>07</td><td>12/06/2027</td><td><strong>Ponte Alta</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+   <tr><td>08</td><td>26/06/2027</td><td><strong>Painel</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+  </tbody></table></div>
+  <p class="agenda-note">* Os locais dos encontros serão divulgados após confirmação com as comunidades e parceiros locais. As datas correspondem à programação prevista e poderão ser atualizadas pelos canais oficiais do projeto.</p>
  </div>
 </section>
 
@@ -138,10 +160,10 @@ const fallbackActions=[
  {date:'22/08/2026',city:'Lages',place:'Bairro Centenário',status:'done',label:'Realizado',lat:-27.814,lon:-50.307,googleMapsQuery:'Bairro Centenário, Lages, SC'},
  {date:'12/09/2026',city:'Urubici',place:'CRAS',status:'done',label:'Realizado',lat:-28.015,lon:-49.592,googleMapsQuery:'CRAS, Urubici, SC'},
  {date:'26/09/2026',city:'Lages',place:'Salto Caveiras',status:'done',label:'Realizado',lat:-27.725,lon:-50.472,googleMapsQuery:'Salto Caveiras, Lages, SC'},
- {date:'17/10/2026',city:'São Joaquim',place:'CRAS',status:'done',label:'Realizado',lat:-28.293,lon:-49.932,googleMapsQuery:'CRAS, São Joaquim, SC'},
- {date:'31/10/2026',city:'Palmeira',place:'Salão Paroquial',status:'next',label:'Previsto',lat:-27.583,lon:-50.158,googleMapsQuery:'Salão Paroquial, Palmeira, SC'},
- {date:'14/11/2026',city:'Anita Garibaldi',place:'A definir',status:'next',label:'Previsto',lat:-27.689,lon:-51.127,googleMapsQuery:'Anita Garibaldi, SC'},
- {date:'28/11/2026',city:'Correia Pinto',place:'A definir',status:'next',label:'Previsto',lat:-27.584,lon:-50.361,googleMapsQuery:'Correia Pinto, SC'}
+ {date:'10/10/2026',city:'São Joaquim',place:'A definir',status:'done',label:'Realizado',lat:-28.293,lon:-49.932,googleMapsQuery:'São Joaquim, SC'},
+ {date:'24/10/2026',city:'Palmeira',place:'A definir',status:'done',label:'Realizado',lat:-27.583,lon:-50.158,googleMapsQuery:'Palmeira, SC'},
+ {date:'14/11/2026',city:'Anita Garibaldi',place:'A definir',status:'done',label:'Realizado',lat:-27.689,lon:-51.127,googleMapsQuery:'Anita Garibaldi, SC'},
+ {date:'28/11/2026',city:'Correia Pinto',place:'A definir',status:'done',label:'Realizado',lat:-27.584,lon:-50.361,googleMapsQuery:'Correia Pinto, SC'}
 ];
 let actions=[...fallbackActions];
 const mapBounds={north:-25.72,south:-29.49,west:-53.98,east:-48.32};
