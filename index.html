@@ -17,7 +17,7 @@
     <button class="menu-btn" aria-label="Abrir menu">☰</button>
     <nav id="menu">
       <a href="#inicio">Início</a><a href="#projeto">O projeto</a><a href="#como-funciona">Como funciona</a>
-      <a href="#mapa">Mapa</a><a href="#cronograma">2026</a><a href="#cronograma-2027">Cronograma 2027</a><a href="#equipe">Equipe</a>
+      <a href="#mapa">Mapa</a><a href="#cronograma">Cronogramas</a><a href="#equipe">Equipe</a>
       <a href="#solicitar" class="nav-cta">Solicitar atendimento</a>
     </nav>
   </div>
@@ -99,31 +99,31 @@
 
 <section id="cronograma" class="section">
  <div class="container">
-  <div class="section-head"><span class="eyebrow">RETROSPECTIVA • 2026</span><h2>Encontros realizados</h2><p>Os oito encontros previstos para o período de agosto a novembro de 2026 foram concluídos, fortalecendo a presença do Projeto Pro Bono junto às comunidades da região.</p></div>
-  <div class="filters"><button class="filter active" data-filter="all">Todos os encontros</button><button class="filter" data-filter="done">Realizados</button></div>
-  <div class="table-wrap"><table id="schedule"><thead><tr><th>Data</th><th>Cidade</th><th>Local</th><th>Situação</th></tr></thead><tbody></tbody></table></div>
- </div>
-</section>
-
-<section id="cronograma-2027" class="section alt">
- <div class="container">
-  <div class="section-head"><span class="eyebrow">CONTINUIDADE • 2027</span><h2>O Pro Bono segue em movimento</h2><p>Em 2027, o Projeto de Extensão Pro Bono UNIPLAC dará continuidade às ações itinerantes, ampliando sua presença regional e aproximando ainda mais a universidade das comunidades. Confira a programação prevista para o primeiro semestre.</p></div>
-  <div class="agenda-intro">
-   <div class="agenda-intro-icon">✦</div>
-   <div><strong>Uma nova etapa, o mesmo compromisso.</strong><p>Seguimos conectando conhecimento, acolhimento e garantia de direitos, com atuação interdisciplinar e compromisso com a comunidade.</p></div>
-   <div class="agenda-count"><strong>8</strong><span>encontros previstos</span></div>
+  <div class="section-head"><span class="eyebrow">AGENDA DO PROJETO</span><h2>Cronograma de encontros</h2><p>Acompanhe a retrospectiva de 2026 e a programação prevista para 2027.</p></div>
+  <div class="schedule-tabs" role="tablist" aria-label="Selecionar ano do cronograma">
+   <button class="schedule-tab active" type="button" data-year="2026" role="tab" aria-selected="true">2026</button>
+   <button class="schedule-tab" type="button" data-year="2027" role="tab" aria-selected="false">2027</button>
   </div>
-  <div class="table-wrap agenda-table-wrap"><table id="schedule-2027"><thead><tr><th>Encontro</th><th>Data</th><th>Cidade</th><th>Local</th><th>Situação</th></tr></thead><tbody>
-   <tr><td>01</td><td>06/03/2027</td><td><strong>Capão Alto</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
-   <tr><td>02</td><td>20/03/2027</td><td><strong>Bocaina do Sul</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
-   <tr><td>03</td><td>10/04/2027</td><td><strong>Otacílio Costa</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
-   <tr><td>04</td><td>24/04/2027</td><td><strong>Urupema</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
-   <tr><td>05</td><td>08/05/2027</td><td><strong>Rio Rufino</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
-   <tr><td>06</td><td>22/05/2027</td><td><strong>São José do Cerrito</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
-   <tr><td>07</td><td>12/06/2027</td><td><strong>Ponte Alta</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
-   <tr><td>08</td><td>26/06/2027</td><td><strong>Painel</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
-  </tbody></table></div>
-  <p class="agenda-note">* Os locais dos encontros serão divulgados após confirmação com as comunidades e parceiros locais. As datas correspondem à programação prevista e poderão ser atualizadas pelos canais oficiais do projeto.</p>
+  <div class="schedule-panel" id="panel-2026" role="tabpanel">
+   <div class="section-head schedule-subhead"><span class="eyebrow">RETROSPECTIVA • 2026</span><h3>Encontros realizados</h3><p>Os oito encontros previstos para o período de agosto a novembro de 2026 foram concluídos.</p></div>
+   <div class="filters"><button class="filter active" data-filter="all">Todos os encontros</button><button class="filter" data-filter="done">Realizados</button></div>
+   <div class="table-wrap"><table id="schedule"><thead><tr><th>Data</th><th>Cidade</th><th>Local</th><th>Situação</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <div class="schedule-panel" id="panel-2027" role="tabpanel" hidden>
+   <div class="section-head schedule-subhead"><span class="eyebrow">CONTINUIDADE • 2027</span><h3>O Pro Bono segue em movimento</h3><p>Confira a programação prevista para o primeiro semestre de 2027. Os locais serão informados após confirmação.</p></div>
+   <div class="agenda-intro"><div class="agenda-intro-icon">✦</div><div><strong>Uma nova etapa, o mesmo compromisso.</strong><p>Seguimos conectando conhecimento, acolhimento e garantia de direitos, com atuação interdisciplinar e compromisso com a comunidade.</p></div><div class="agenda-count"><strong>8</strong><span>encontros previstos</span></div></div>
+   <div class="table-wrap agenda-table-wrap"><table id="schedule-2027"><thead><tr><th>Data</th><th>Cidade</th><th>Local</th><th>Situação</th></tr></thead><tbody>
+    <tr><td>06/03/2027</td><td><strong>Capão Alto</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+    <tr><td>20/03/2027</td><td><strong>Bocaina do Sul</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+    <tr><td>10/04/2027</td><td><strong>Otacílio Costa</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+    <tr><td>24/04/2027</td><td><strong>Urupema</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+    <tr><td>08/05/2027</td><td><strong>Rio Rufino</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+    <tr><td>22/05/2027</td><td><strong>São José do Cerrito</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+    <tr><td>12/06/2027</td><td><strong>Ponte Alta</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+    <tr><td>26/06/2027</td><td><strong>Painel</strong></td><td>A definir</td><td><span class="tag next">Programado</span></td></tr>
+   </tbody></table></div>
+   <p class="agenda-note">* Os locais dos encontros de 2027 serão divulgados após confirmação com as comunidades e parceiros locais. As datas correspondem à programação prevista e poderão ser atualizadas pelos canais oficiais do projeto.</p>
+  </div>
  </div>
 </section>
 
@@ -161,9 +161,9 @@ const fallbackActions=[
  {date:'12/09/2026',city:'Urubici',place:'CRAS',status:'done',label:'Realizado',lat:-28.015,lon:-49.592,googleMapsQuery:'CRAS, Urubici, SC'},
  {date:'26/09/2026',city:'Lages',place:'Salto Caveiras',status:'done',label:'Realizado',lat:-27.725,lon:-50.472,googleMapsQuery:'Salto Caveiras, Lages, SC'},
  {date:'10/10/2026',city:'São Joaquim',place:'A definir',status:'done',label:'Realizado',lat:-28.293,lon:-49.932,googleMapsQuery:'São Joaquim, SC'},
- {date:'24/10/2026',city:'Palmeira',place:'A definir',status:'done',label:'Realizado',lat:-27.583,lon:-50.158,googleMapsQuery:'Palmeira, SC'},
- {date:'14/11/2026',city:'Anita Garibaldi',place:'A definir',status:'done',label:'Realizado',lat:-27.689,lon:-51.127,googleMapsQuery:'Anita Garibaldi, SC'},
- {date:'28/11/2026',city:'Correia Pinto',place:'A definir',status:'done',label:'Realizado',lat:-27.584,lon:-50.361,googleMapsQuery:'Correia Pinto, SC'}
+ {date:'24/10/2026',city:'Palmeira',place:'Complexo Educacional — Rua Carmosino Alves, s/n',status:'done',label:'Realizado',lat:-27.583,lon:-50.158,googleMapsQuery:'Palmeira, SC'},
+ {date:'14/11/2026',city:'Anita Garibaldi',place:'Assistência Social do Município — Rua Pedro Zampieri, 171',status:'done',label:'Realizado',lat:-27.689,lon:-51.127,googleMapsQuery:'Anita Garibaldi, SC'},
+ {date:'28/11/2026',city:'Correia Pinto',place:'CECOP — Centro de Apoio Empresarial de Correia Pinto',status:'done',label:'Realizado',lat:-27.584,lon:-50.361,googleMapsQuery:'Correia Pinto, SC'}
 ];
 let actions=[...fallbackActions];
 const mapBounds={north:-25.72,south:-29.49,west:-53.98,east:-48.32};
@@ -198,6 +198,7 @@ async function loadRemote(){
 }
 renderAll();
 document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');renderTable(btn.dataset.filter);}));
+document.querySelectorAll('.schedule-tab').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.schedule-tab').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-selected',b===btn?'true':'false');});document.querySelectorAll('.schedule-panel').forEach(p=>p.hidden=p.id!=='panel-'+btn.dataset.year);}));
 document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('#menu').classList.toggle('open'));
 document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.querySelector('#menu').classList.remove('open')));
 const requestForm=document.getElementById('request-form');

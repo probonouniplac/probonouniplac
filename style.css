@@ -54,3 +54,12 @@
 .tag.next{background:#f7eed9;color:#8c6719}
 .agenda-note{font-size:13px;color:var(--muted);margin:14px 2px 0}
 @media(max-width:650px){.agenda-intro{grid-template-columns:48px 1fr;padding:19px;gap:12px}.agenda-intro-icon{width:44px;height:44px;font-size:25px}.agenda-count{grid-column:1/-1;border-left:0;border-top:1px solid rgba(255,255,255,.2);padding:12px 0 0;display:flex;align-items:center;justify-content:center;gap:9px}.agenda-count strong{font-size:28px}.agenda-count span{font-size:12px}}
+
+/* Navegação compacta entre os cronogramas anuais */
+.schedule-tabs{display:flex;gap:10px;margin:0 0 28px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.schedule-tab{border:1px solid var(--line);background:#fff;color:var(--navy);font:inherit;font-weight:800;padding:10px 26px;border-radius:9px;cursor:pointer;transition:.2s}
+.schedule-tab.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.schedule-panel[hidden]{display:none!important}
+.schedule-subhead{margin-bottom:22px}
+.schedule-subhead h3{font-size:clamp(22px,3vw,30px);margin:6px 0}
+@media(max-width:600px){.schedule-tabs{gap:8px}.schedule-tab{flex:1;padding:10px 14px}}
